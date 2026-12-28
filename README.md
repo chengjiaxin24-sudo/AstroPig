@@ -1,6 +1,6 @@
 # AstroPig · 哼哼
 
-**AstroPig was created by Ziyue Zhu ** · <zhuziyue25@mails.ucas.ac.cn>
+**AstroPig was created by Ziyue Zhu** · <zhuziyue25@mails.ucas.ac.cn>
 
 **Upload only.** The sole contribution of the owner of `chengjiaxin24-sudo` was uploading the files to GitHub. The account owner had no role in designing or developing AstroPig.
 
