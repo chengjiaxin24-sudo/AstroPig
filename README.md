@@ -4,7 +4,7 @@
 
 **Upload only.** The sole contribution of the owner of `chengjiaxin24-sudo` was uploading the files to GitHub. The account owner had no role in designing or developing AstroPig.
 
-**「哼哼」由朱子悦（Ziyue Zhu）创作。** `chengjiaxin24-sudo` 账号所有者仅负责将文件上传至 GitHub，未参与设计或开发。
+**「哼哼」由Ziyue Zhu创作。** `chengjiaxin24-sudo` 账号所有者仅负责将文件上传至 GitHub，未参与设计或开发。
 
 A little desktop pig that types when you work, reads along with your papers, and draws Feynman diagrams between breaks. Right-click the pig to choose an activity, set a focus timer, or pick a pose for each app.
 
